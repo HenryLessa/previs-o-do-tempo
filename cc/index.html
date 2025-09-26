@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>previsao do tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js"></script>
+</head>
+<body>
+    <div class="principal">
+        <div class="caixa-maior">
+            <h1 class="titulo">previsao do tempo</h1>
+            <input class="input-cidade" type="text" placeholder="digte a cidade">
+
+            <button onclick="clique()" class="bnt-pesquisar">pesquisar</button>
+            
+            <div class="menor">
+                <h2 class="cidade">tempo em <span class="nome-cid">---</span></h2>
+                <p class="tempo"><span class="tpr">---</span>°C</p>
+
+                <img class="img" id="icon" src="./img/baixados.webp" >
+
+                <p class="descricao">Descrição: <span class="desc">---</span></p>
+
+                <p class="umidade">Umidade: <span class="umi">---</span></p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

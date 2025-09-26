@@ -1,0 +1,116 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(247, 229, 191);
+    height: 100vh;
+    width: 100;
+    text-align: center;
+}
+
+.caixa-maior {
+    background-color: rgb(216, 195, 138);
+    width: 95%;
+    max-width: 45rem;
+    opacity: 0.91;
+    padding: 1.5rem;
+    border-radius: 1.563rem;
+}
+
+.titulo {
+    text-transform: uppercase;
+    background-color: rgb(122, 80, 104);
+    opacity: 0.8;
+    color:  rgb(216, 195, 138);
+    margin-bottom: 1.25rem;
+    text-align: center;
+    border-radius: 1.563rem;
+
+}
+
+.input-cidade {
+    border: none;
+    outline: none;
+    padding: 0.625rem;
+    border-radius: 1.563rem;
+    font-size: 1.4rem;
+    background-color: rgb(122, 80, 104);
+    cursor: pointer;
+    margin: 1rem 2rem;
+    width: calc(100% - 100px);
+    color: rgb(255, 238, 208);
+}
+
+.input-cidade:hover {
+    transition: 0.3seg;
+    color: #ffffff;
+    background-color:rgb(122, 80, 104);
+}
+
+.input-cidade:active {
+    opacity: 0.8;
+    color: #07539f;
+}
+
+.bnt-pesquisar {
+    border: none;
+    border-radius: 2rem;
+    text-align: center;
+    outline: none;
+    padding: 0.5rem;
+    background-color: rgb(122, 80, 104);
+    cursor: pointer;
+    padding: 0.625rem;
+    border-radius: 1.563rem;
+    font-size: 1.4rem;
+    margin: 1rem 2rem;
+    width: calc(100% - 200px);
+}
+
+.bnt-pesquisar:hover {
+    background-color:rgb(85, 60, 74);
+    color: #ffff;
+    transition: 0.5ms;
+}
+
+
+.bnt-pesquisar:active {
+    background-color:  rgb(122, 80, 104);
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+
+.caixa-menor {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3rem;
+    background-color: rgb(255, 0, 0);
+
+}
+
+.cidade,
+.tempo,
+.descricao,
+.umidade {
+    font-size: 2rem;
+    text-align: center;
+    justify-content: center;
+    color: #ffffff;
+    text-align: center;
+    margin: 0.625rem;
+}
+.img {
+    width: 4rem;
+    border-radius: 1rem;
+    margin-bottom: 0.6rem;
+}
+#icon{
+    width: 9rem;
+}
